@@ -1,7 +1,10 @@
 <?php
 
 return [
-
+    'abstract_email' => [
+    'key' => env('ABSTRACT_EMAIL_KEY'),
+    'url' => env('ABSTRACT_EMAIL_URL'),
+],
     /*
     |--------------------------------------------------------------------------
     | Third Party Services
