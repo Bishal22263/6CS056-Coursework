@@ -56,3 +56,5 @@ Route::middleware('auth')->group(function () {
     Route::post('/logout', [LoginController::class, 'destroy']);
     Route::view('/dashboard', 'dashboard')->middleware('verified')->name('dashboard');
 });
+
+Route::get('/owner', fn () => 'Owner area')->middleware(['auth', 'verified', 'role:owner']);
